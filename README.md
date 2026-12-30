@@ -111,16 +111,16 @@ Hexahedral meshes for inclusions and voids, with geometry checks and finite-elem
 <summary><strong>All upstream contributions</strong> · automatically updated</summary>
 
 <!-- OPEN-SOURCE-WORK:START -->
-**7 merged PRs · 5 open PRs · 9 repositories**
+**8 merged PRs · 4 open PRs · 9 repositories**
 
 | Project | Upstream work | Open PRs | Latest contribution |
 | --- | ---: | ---: | --- |
 | [OpenRadioss (OpenCourant)](https://github.com/OpenCourant/OpenCourant) | [1 PR](https://github.com/OpenCourant/OpenCourant/pulls?q=is%3Apr%20author%3Alililii124%20is%3Amerged) · [Commit history](https://github.com/OpenCourant/OpenCourant/commits/main/?author=lililii124) | — | [#76 · Fix JWL unreacted bulk modulus pressure units](https://github.com/OpenCourant/OpenCourant/pull/76) |
+| [topp](https://github.com/edemaine/topp) | [1 PR](https://github.com/edemaine/topp/pulls?q=is%3Apr%20author%3Alililii124%20is%3Amerged) | — | [#106 · Record a Lean formalization for Problem 27 (Hexahedral Meshing)](https://github.com/edemaine/topp/pull/106) |
 | [SOFA](https://github.com/sofa-framework/sofa) | [1 PR](https://github.com/sofa-framework/sofa/pulls?q=is%3Apr%20author%3Alililii124%20is%3Amerged) | — | [#6377 · \[HyperElastic\] Fix inverted Stable Neo-Hookean scene and add regres…](https://github.com/sofa-framework/sofa/pull/6377) |
 | [SPHinXsys](https://github.com/Xiangyu-Hu/SPHinXsys) | [3 PRs](https://github.com/Xiangyu-Hu/SPHinXsys/pulls?q=is%3Apr%20author%3Alililii124%20is%3Amerged) | — | [#1127 · Add Johnson–Cook material and CPU/SYCL necking examples](https://github.com/Xiangyu-Hu/SPHinXsys/pull/1127) |
 | [JAX-FEM](https://github.com/deepmodeling/jax-fem) | [1 PR](https://github.com/deepmodeling/jax-fem/pulls?q=is%3Apr%20author%3Alililii124%20is%3Amerged) | — | [#96 · Limit Newton iterations and report nonconvergence](https://github.com/deepmodeling/jax-fem/pull/96) |
 | [OpenDiS](https://github.com/OpenDiS/OpenDiS) | [1 PR](https://github.com/OpenDiS/OpenDiS/pulls?q=is%3Apr%20author%3Alililii124%20is%3Amerged) | — | [#44 · Fix ParaDiS extension installation validation and relative paths](https://github.com/OpenDiS/OpenDiS/pull/44) |
-| [topp](https://github.com/edemaine/topp) | — | [1](https://github.com/edemaine/topp/pulls?q=is%3Apr%20author%3Alililii124%20is%3Aopen) | [#106 · Record a Lean formalization for Problem 27 (Hexahedral Meshing)](https://github.com/edemaine/topp/pull/106) |
 | [Peridigm](https://github.com/peridigm/peridigm) | — | [1](https://github.com/peridigm/peridigm/pulls?q=is%3Apr%20author%3Alililii124%20is%3Aopen) | [#407 · Add HJC correspondence material](https://github.com/peridigm/peridigm/pull/407) |
 | [PySPH](https://github.com/pypr/pysph) | — | [2](https://github.com/pypr/pysph/pulls?q=is%3Apr%20author%3Alililii124%20is%3Aopen) | [#439 · Fix CRKSPH OpenCL kernel compilation](https://github.com/pypr/pysph/pull/439) |
 | [SoliDualSPHysics](https://github.com/naqibr/SoliDualSPHysics) | — | [1](https://github.com/naqibr/SoliDualSPHysics/pulls?q=is%3Apr%20author%3Alililii124%20is%3Aopen) | [#2 · Add HJC concrete material](https://github.com/naqibr/SoliDualSPHysics/pull/2) |
